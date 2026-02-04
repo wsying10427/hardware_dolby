@@ -41,8 +41,6 @@ PRODUCT_PACKAGES += \
 
 # Proprietary blobs
 PRODUCT_COPY_FILES += \
-    hardware/dolby/proprietary/system_ext/priv-app/daxService/daxService.apk:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/daxService/daxService.apk \
-    hardware/dolby/proprietary/system_ext/priv-app/DaxUI/DaxUI.apk:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/DaxUI/DaxUI.apk \
     hardware/dolby/proprietary/system/lib64/vendor.dolby.hardware.dms@2.0.so:$(TARGET_COPY_OUT_SYSTEM)/lib64/vendor.dolby.hardware.dms@2.0.so \
     hardware/dolby/proprietary/vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.dolby.hardware.dms@2.0-service \
     hardware/dolby/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc \
